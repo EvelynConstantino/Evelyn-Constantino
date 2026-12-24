@@ -27,7 +27,7 @@ class Evelyn:
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge)
 ![Sankhya](https://img.shields.io/badge/Sankhya-00A651?style=for-the-badge)
-![Modelagem de Dados](https://img.shields.io/badge/Modelagem_de_Dados-2E7D32?style=for-the-badge)
+
 
 ## 🚀 `Projetos`
 
