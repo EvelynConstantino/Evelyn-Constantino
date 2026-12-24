@@ -1,6 +1,6 @@
 <div align="center">
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6A00F4,100:00F5D4&height=220&section=header&text=Evelyn%20ConstantinoBandeira&fontColor=FFFFFF&fontSize=48&animation=fadeIn)
+![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6A00F4,100:00F5D4&height=220&section=header&text=Evelyn%20Constantino&fontColor=FFFFFF&fontSize=48&animation=fadeIn)
 
 ![digitando](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&lines=%3E+Ol%C3%A1%2C+mundo!+%F0%9F%91%8B;%3E+Estagi%C3%A1ria+de+TI;%3E+Estudante+de+ADS;%3E+Python+%7C+SQL+%7C+JavaScript)
 
