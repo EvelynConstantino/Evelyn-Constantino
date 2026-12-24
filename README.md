@@ -36,7 +36,7 @@ class Evelyn:
 
 ## 📡 `Conectar`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/SEU-USUARIO)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/SEU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/evelyn-constantino-26bb2226a)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/evelyn_constantino)
 
 ![rodapé](https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,100:6A00F4&height=100&section=footer)
